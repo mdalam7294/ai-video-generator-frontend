@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Video Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>AI Course Video Generator</h1>
+  <p>Create AI-powered videos with human voice</p>
+
+  <textarea id="scriptInput" placeholder="Enter your script here..."></textarea>
+
+  <select id="voiceSelect">
+    <option value="male">Male Voice (US)</option>
+    <option value="female">Female Voice (US)</option>
+  </select>
+
+  <button onclick="generateVideo()">Generate Video</button>
+
+  <div id="loader" class="hidden">Generating video...</div>
+
+  <video id="videoPreview" controls class="hidden"></video>
+
+  <a id="downloadBtn" class="hidden" download="ai-video.mp4">Download Video</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
